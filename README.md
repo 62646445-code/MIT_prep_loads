@@ -1,2 +1,2 @@
 # MIT_prep_loads
-First proyecto of coding in Python 😝
+First project of coding in Python 😝
